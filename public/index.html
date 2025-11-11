@@ -1,40 +1,46 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>Realtime Camera App</title>
 </head>
 <body>
-     <h2>📷 Realtime Camera</h2>
-
-  <video id="videoFeed" autoplay playsinline></video>
-  <canvas id="canvas" class="hidden"></canvas>
-
-  <div class="io-areas">
-    <div>
-      <label for="baseURL">Base API:</label><br>
-      <input id="baseURL" value="http://localhost:5000">
+  <div class="container">
+    <div class="video-section">
+      <h2><strong>📷 Realtime Camera</strong></h2>
+      <video id="videoFeed" autoplay playsinline></video>
+      <canvas id="canvas" class="hidden"></canvas>
     </div>
-    <div>
-      <label for="instructionText">Instruction:</label><br>
-      <textarea id="instructionText" rows="2" cols="60">What do you see?</textarea>
-    </div>
-    <div>
-      <label for="responseText">Response:</label><br>
-      <textarea id="responseText" rows="2" cols="60" readonly placeholder="Waiting for response..."></textarea>
-    </div>
-  </div>
 
-  <div class="controls">
-    <label for="intervalSelect">Interval:</label>
-    <select id="intervalSelect">
-      <option value="100">100ms</option>
-      <option value="500" selected>500ms</option>
-      <option value="1000">1s</option>
-    </select>
-    <button id="startButton" class="start">Start</button>
+    <div class="form-section">
+      <div class="form-group">
+        <label for="baseURL">Base API:</label>
+        <input id="baseURL" value="http://localhost:5000" />
+      </div>
+
+      <div class="form-group">
+        <label for="instructionText">Instruction:</label>
+        <textarea id="instructionText" rows="2">What do you see?</textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="responseText">Response:</label>
+        <textarea id="responseText" rows="2" readonly placeholder="Waiting for response..."></textarea>
+      </div>
+
+      <div class="controls">
+        <label for="intervalSelect">Interval:</label>
+        <select id="intervalSelect">
+          <option value="100">100ms</option>
+          <option value="500" selected>500ms</option>
+          <option value="1000">1s</option>
+        </select>
+
+        <button id="startButton" class="start">Start</button>
+      </div>
+    </div>
   </div>
 
   <script src="script.js"></script>

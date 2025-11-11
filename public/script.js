@@ -4,7 +4,7 @@ const baseURL = document.getElementById('baseURL');
 const instructionText = document.getElementById('instructionText');
 const responseText = document.getElementById('responseText');
 const intervalSelect = document.getElementById('intervalSelect');
-const startButton = document.getElementById('startButton');
+const startButton = document.getElementById('toggleButton');
 
 let stream;
 let intervalId;

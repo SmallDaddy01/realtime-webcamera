@@ -1,51 +1,106 @@
 body {
-  font-family: Arial, sans-serif;
-  padding: 20px;
-  background-color: #f7f7f7;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f0f8ff, #e6ffe6);
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  width: 100%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  justify-content: space-between;
+}
+
+.video-section {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
 }
 
 h2 {
-  color: #333;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 15px;
 }
 
 video {
-  border: 2px solid #ccc;
-  width: 320px;
-  height: auto;
-  display: block;
-  margin-bottom: 10px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  border: 3px solid #4caf50;
 }
 
-textarea, input, select {
+canvas.hidden {
+  display: none;
+}
+
+.form-section {
+  flex: 1;
+  min-width: 300px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+textarea,
+input,
+select {
   width: 100%;
-  max-width: 600px;
-  padding: 8px;
-  margin-top: 5px;
-  margin-bottom: 15px;
+  padding: 10px;
+  margin-top: 6px;
   border: 1px solid #ccc;
-  border-radius: 4px;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 1rem;
 }
 
 .controls {
-  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
 }
 
 button.start {
-  background-color: green;
+  background-color: #4caf50;
   color: white;
-  padding: 8px 16px;
-  border: none;
-  border-radius: 4px;
 }
 
 button.stop {
-  background-color: red;
+  background-color: #f44336;
   color: white;
-  padding: 8px 16px;
-  border: none;
-  border-radius: 4px;
 }
 
-.hidden {
-  display: none;
+/* Responsive tweak */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
 }
